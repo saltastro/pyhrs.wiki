@@ -6,7 +6,7 @@ These installation instructions are for installing pyhrs with Anaconda. They ass
    
      #install conda packages
      conda install astropy scipy matplotlib pyqt 
-     conda install -c astropy ccdproc 
+     conda install -c astropy ccdproc specutils
   
      # install pip packages
      pip install pyspectrograph 
