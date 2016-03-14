@@ -1,0 +1,17 @@
+Prior to using pyhrs, you will need to download several data files that can be downloaded here: http://pysalt.salt.ac.za/hrs/
+
+
+From there, go into the directory with raw data and do the following steps.  
+0) Go into directory with raw data
+1) Make a symbolic link to the pyhrs scripts directory
+ln -s [pyhrs]/scripts scripts
+2) Reduce the data
+Example: python scripts/process.py [raw file] [mr]/[bias file] [mr]/[order file] [mr]/[flat file]
+
+python scripts/process.py H201512050014.fits ~/Pipeline/hrs_data/mr/HBIAS.fits ~/Pipeline/hrs_data/mr/HORDER.fits ~/Pipeline/hrs_data/mr/HFLAT.fits 
+3) Extract the wavelength calibration spectra
+python scripts/extract.py [process file] [mr]/[Order file] [mr] 
+python scripts/extract.py pH201512050014.fits ~/Pipeline/hrs_data/mr/HORDER.fits ~/Pipeline/hrs_data/mr/
+
+4) This should produce a file p[raw file_name]_spec.fits that has order, wavelength, and flux in it. 
+
