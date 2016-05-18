@@ -1,5 +1,6 @@
 Prior to using pyhrs, you will need to download several data files that can be downloaded here: http://pysalt.salt.ac.za/hrs/
-
+And you will also need to clone this repository somewhere.    
+git clone https://github.com/saltastro/pyhrs
 
 From there, go into the directory with raw data and do the following steps.  
 
@@ -7,6 +8,8 @@ From there, go into the directory with raw data and do the following steps.
 2. Make a symbolic link to the pyhrs scripts directory
 
         ln -s [pyhrs]/scripts scripts
+    
+   where [pyhrs] is the directory where you have cloned the repository. 
 
 3. Reduce the data
 
