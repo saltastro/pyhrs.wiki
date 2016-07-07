@@ -1,1 +1,1 @@
-All calibration data is publicly available with a [WebManager](https://www.salt.ac.za/wm/) user name and login.  The data can be browsed and download from [here](https://hrscal.salt.ac.za/)
+All calibration data is publicly available with a [WebManager](https://www.salt.ac.za/wm/) user name and login.  The data can be browsed and download from [here](https://hrscal.salt.ac.za/).
