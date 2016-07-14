@@ -13,9 +13,9 @@ From there, go into the directory with raw data and do the following steps.
 
 3. Reduce the data
 
-        python scripts/process.py [raw file] [mr]/[bias file] [mr]/[order file] [mr]/[flat file]
+        python scripts/process.py [raw file] [mr]/[bias file] --o [mr]/[order file] --f [mr]/[flat file]
 
-        python scripts/process.py H201512050014.fits ~/Pipeline/hrs_data/mr/HBIAS.fits ~/Pipeline/hrs_data/mr/HORDER.fits ~/Pipeline/hrs_data/mr/HFLAT.fits
+        python scripts/process.py H201512050014.fits ~/Pipeline/hrs_data/mr/HBIAS.fits --o ~/Pipeline/hrs_data/mr/HORDER.fits --f ~/Pipeline/hrs_data/mr/HFLAT.fits
  
 4.  Extract the wavelength calibration spectra
 
