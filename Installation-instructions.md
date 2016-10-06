@@ -5,7 +5,7 @@ These installation instructions are for installing pyhrs with Anaconda. They ass
      source activate pyhrs 
    
      #install conda packages
-     conda install astropy scipy matplotlib pyqt==4 
+     conda install astropy scipy matplotlib pyqt=4 
      conda install -c astropy ccdproc specutils
   
      # install pip packages
