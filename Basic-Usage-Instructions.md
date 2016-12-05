@@ -1,6 +1,10 @@
 Prior to using pyhrs, you will need to download several data files that can be downloaded here: http://pysalt.salt.ac.za/hrs/
+
 And you will also need to clone this repository somewhere.    
 git clone https://github.com/saltastro/pyhrs
+
+Calibrations files close to the date of your observations can be downloaded from here:
+https://hrscal.salt.ac.za/
 
 From there, go into the directory with raw data and do the following steps.  
 
