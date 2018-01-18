@@ -9,7 +9,7 @@ These installation instructions are for installing pyhrs with Anaconda. They ass
      conda install -c astropy ccdproc
   
      # install pip packages
-     pip install pyspectrograph specutils
+     pip install pyspectrograph=0.31 specutils=0.2
 
      #download development version of pyhrs
      git clone https://github.com/saltastro/pyhrs.git
