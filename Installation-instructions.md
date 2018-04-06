@@ -18,7 +18,7 @@ These installation instructions are for installing pyhrs with Anaconda. They ass
      cd ..
 
      #If you will be re-identifying orders, then download specreduce as weel
-     git clone https://github.com/crawfordsm/specreduce.git
+     git clone https://github.com/crawfordsm/specidentify
      cd specreduce
      python setup.py develop
      cd ..
